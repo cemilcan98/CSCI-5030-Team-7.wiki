@@ -1,5 +1,3 @@
-Welcome to the CSCI-5030-Team-7 wiki!
-
 For English Grammar Error Correction:
 
 * Loss:
